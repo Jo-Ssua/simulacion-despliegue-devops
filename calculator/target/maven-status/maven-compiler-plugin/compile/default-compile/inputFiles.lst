@@ -1,0 +1,10 @@
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/AppConfig.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/controller/CalculadoraController.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/dto/OperacionRequestDto.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/repository/OperacionRepository.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/dto/OperacionResponseDto.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/App.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/service/impl/CalculadoraServiceImpl.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/service/CalculadoraService.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/entity/Operacion.java
+/home/n01r/Documentos/Universidad/Septimo/IngeV/Taller2-simulacion/calculadora/calculator/src/main/java/com/example/mapper/OperacionMapper.java
