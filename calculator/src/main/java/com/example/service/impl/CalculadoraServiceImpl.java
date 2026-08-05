@@ -10,16 +10,14 @@ import com.example.mapper.OperacionMapper;
 import com.example.repository.OperacionRepository;
 import com.example.service.CalculadoraService;
 
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 
 @Service
 public class CalculadoraServiceImpl implements CalculadoraService {
 
     private final OperacionRepository operacionRepository;
     private final OperacionMapper operacionMapper;
-    private final long tiempoInicio = System.currentTimeMillis();
+    
 
     public CalculadoraServiceImpl(OperacionRepository operacionRepository, OperacionMapper operacionMapper) {
         this.operacionRepository = operacionRepository;
