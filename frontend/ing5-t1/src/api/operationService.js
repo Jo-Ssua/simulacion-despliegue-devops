@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const baseUrl = 'http://ip_contenedor_backend:8080';
+const baseUrl = 'http://localhost:8080';
 
 export async function sum(a, b) {
   try {

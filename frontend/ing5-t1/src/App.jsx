@@ -9,7 +9,7 @@ function App() {
   async function handleSum(a, b) {
     try {
       const data = await sum(a, b)
-      setResult(data)
+      setResult(data.resultado)
     } catch (error) {
       setResult('Error al conectar con el servidor')
     }
@@ -18,7 +18,7 @@ function App() {
   async function handleSubstraction(a, b) {
     try {
       const data = await sub(a, b)
-      setResult(data)
+      setResult(data.resultado)
     } catch (error) {
       setResult('Error al conectar con el servidor')
     }
@@ -27,7 +27,7 @@ function App() {
   async function handleMultiplication(a, b) {
     try {
       const data = await mult(a, b)
-      setResult(data)
+      setResult(data.resultado)
     } catch (error) {
       setResult('Error al conectar con el servidor')
     }
@@ -41,7 +41,7 @@ function App() {
     
     try {
       const data = await div(a, b)
-      setResult(data)
+      setResult(data.resultado)
     } catch (error) {
       setResult('Error al conectar con el servidor')
     }

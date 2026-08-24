@@ -1,8 +1,8 @@
 CREATE TABLE IF NOT EXISTS operaciones (
-    id SERIAL PRIMARY KEY,
-    tipo VARCHAR(20) NOT NULL,        -- suma, resta, multiplicacion, division
-    operando1 DOUBLE PRECISION NOT NULL,
-    operando2 DOUBLE PRECISION NOT NULL,
+    id BIGSERIAL PRIMARY KEY,
+    tipo_operacion VARCHAR(50) NOT NULL,
+    operando_a DOUBLE PRECISION NOT NULL,
+    operando_b DOUBLE PRECISION NOT NULL,
     resultado DOUBLE PRECISION NOT NULL,
-    fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    fecha_creacion TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
