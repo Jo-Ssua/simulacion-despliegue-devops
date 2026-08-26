@@ -1,0 +1,37 @@
+services:
+  db:
+    build:
+      context: ./db
+    container_name: app-db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+  
+  backend:
+    build:
+      context: ./calculator
+    container_name: app-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/calculadora_db
+      - SPRING_DATASOURCE_USERNAME=devops_user
+      - SPRING_DATASOURCE_PASSWORD=devops_pass
+      - SPRING_JPA_HIBERNATE_DDL_AUTO=update
+    depends_on:
+      - db
+    restart: unless-stopped
+  front:
+    build:
+      context: ./frontend/ing5-t1
+    container_name: app-front
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+  
+volumes:
+  postgres_data:
