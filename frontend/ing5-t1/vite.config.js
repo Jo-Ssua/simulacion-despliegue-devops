@@ -8,6 +8,6 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
-  base: '/iaslab/ingesoftV/johan/'
+  base: '/iaslab/ingesoftV/johan/api'
 })
 
