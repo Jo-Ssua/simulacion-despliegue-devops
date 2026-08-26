@@ -16,10 +16,10 @@ jobs:
       - name: Construir y ejecutar contenedores
         run: |
           echo "Deteniendo contenedores existentes..."
-          docker-compose down
+          docker compose down
 
           echo "Construyendo y ejecutando contenedores..."
-          docker-compose up -d --build
+          docker compose up -d --build
 
           echo "Contenedores desplegados correctamente."
 
