@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const baseUrl = '/iaslab/ingesoftV/johan/api/';
+const baseUrl = '/iaslab/ingesoftV/johan/api';
 
 export async function sum(a, b) {
   try {
