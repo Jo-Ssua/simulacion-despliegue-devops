@@ -13,17 +13,11 @@ jobs:
       - name: Descargar código fuente
         uses: actions/checkout@v4
       
-      - name: Construir y ejecutar contenedores
+      - name: Ejecutar script de despliegue remoto
         run: |
-          echo "Deteniendo contenedores existentes..."
-          docker compose down
+          echo "Dando permisos de ejecución al script..."
+          chmod +x ./scripts/deploy.sh
 
-          echo "Construyendo y ejecutando contenedores..."
-          docker compose up -d --build
-
-          echo "Contenedores desplegados correctamente."
-
-      - name: Limpiar imágenes viejas
-        run: |
-          echo "Eliminando imágenes antiguas..."
-          docker image prune -f
+          echo "Iniciando el despliegue hacia el servidor final..."
+          ./scripts/deploy.sh
+  
