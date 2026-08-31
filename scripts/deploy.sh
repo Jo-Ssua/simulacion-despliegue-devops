@@ -12,7 +12,7 @@ docker compose build --no-cache
 docker compose up -d --force-recreate
 
 echo "2. Copiando la configuración de Nginx externo..."
-# Ajusta esta ruta si la carpeta que te asignó la universidad es diferente
+
 DEST_DIR="$HOME/ingesoftV/johan"
 mkdir -p "$DEST_DIR"
 cp nginx.conf "$DEST_DIR/nginx.conf"
