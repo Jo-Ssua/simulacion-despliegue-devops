@@ -19,11 +19,8 @@ cp nginx.conf "$DEST_DIR/nginx.conf"
 chmod -R 755 "$DEST_DIR"
 echo "Configuración copiada exitosamente a $DEST_DIR"
 
-echo "3. Validando y recargando el Nginx de la universidad..."
-sudo nginx -t || true # por si no tenemos sudo 
-sudo systemctl reload nginx || true
 
-echo "4. Ejecutando Healthcheck final..."
+echo "3. Ejecutando Healthcheck final..."
 sleep 3
 curl -sI http://127.0.0.1:3000/ | head -n 5
 
